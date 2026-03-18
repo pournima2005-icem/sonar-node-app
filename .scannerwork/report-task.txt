@@ -1,0 +1,6 @@
+projectKey=sonar-node-app
+serverUrl=http://localhost:9000
+serverVersion=26.3.0.120487
+dashboardUrl=http://localhost:9000/dashboard?id=sonar-node-app
+ceTaskId=5d56d943-9044-49b4-84a6-5b5f5c397af9
+ceTaskUrl=http://localhost:9000/api/ce/task?id=5d56d943-9044-49b4-84a6-5b5f5c397af9
